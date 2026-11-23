@@ -14,63 +14,58 @@ function About() {
         </h1>
 
         {/* Main content */}
-        <div className="mt-16 grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-12">
+        <div className="mt-16 grid grid-cols-1 gap-10 lg:grid-cols-[400px_minmax(0,1fr)] lg:gap-12">
           {/* Personal image */}
-          {/* Personal image */}
-          <div className="md:col-span-4 md:flex md:justify-end">
+          <div className="flex justify-center lg:justify-start">
             <img
-              src="/images/anna.JPG"
+              src="/images/anna.png"
               alt="Anna"
-              className="h-auto w-full max-w-300px object-cover"
+              className="h-auto w-full max-w-[400px] object-contain"
             />
           </div>
 
           {/* Introduction */}
-          <div className="flex flex-col md:col-span-7 md:pt-2">
+          <div className="flex min-w-0 flex-col lg:pt-2">
             {/* Contact links */}
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-line pb-4 text-ink md:flex-nowrap">
-              <span className="shrink-0 text-xs font-medium tracking-widest text-muted">
-                CONTACT
-              </span>
-
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-3 border-b border-line pb-4 text-ink">
               <a
                 href="https://www.linkedin.com/in/annapili-webdeveloper/"
                 target="_blank"
                 rel="noreferrer"
-                className="flex shrink-0 items-center gap-2 text-sm text-muted transition-colors hover:text-ink"
+                className="flex items-center gap-2 text-sm text-muted transition-colors hover:text-ink"
               >
                 <img
                   src="/images/skills/linkedin.svg"
                   alt=""
-                  className="h-8 w-8"
+                  className="h-5 w-5 shrink-0"
                 />
-                in/annapili-webdeveloper
+                <span>in/annapili-webdeveloper</span>
               </a>
 
               <a
                 href="https://github.com/Pannacodes"
                 target="_blank"
                 rel="noreferrer"
-                className="flex shrink-0 items-center gap-2 text-sm text-muted transition-colors hover:text-ink"
+                className="flex items-center gap-2 text-sm text-muted transition-colors hover:text-ink"
               >
                 <img
                   src="/images/skills/github.svg"
                   alt=""
-                  className="h-8 w-8"
+                  className="h-5 w-5 shrink-0"
                 />
-                Pannacodes
+                <span>Pannacodes</span>
               </a>
 
               <a
                 href="mailto:pili.anna@outlook.com"
-                className="flex shrink-0 items-center gap-2 text-sm text-muted transition-colors hover:text-ink"
+                className="flex items-center gap-2 text-sm text-muted transition-colors hover:text-ink"
               >
                 <img
                   src="/images/skills/email.svg"
                   alt=""
-                  className="h-8 w-8"
+                  className="h-5 w-5 shrink-0"
                 />
-                pili.anna@outlook.com
+                <span>pili.anna@outlook.com</span>
               </a>
             </div>
 
