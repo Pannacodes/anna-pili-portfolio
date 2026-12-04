@@ -14,7 +14,7 @@ function Navbar() {
 
           <Link
             to="/about"
-            className="font-sans text-sm text-ink"
+            className="rounded-full px-4 py-2 font-sans text-sm text-ink transition-colors hover:bg-accent"
           >
             about me
           </Link>

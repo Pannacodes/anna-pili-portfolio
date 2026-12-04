@@ -1,10 +1,9 @@
 import { Routes, Route } from "react-router";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import Navbar from "./components/layout/Navbar";
+import Footer from "./components/layout/Footer";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Portfolio from "./pages/projects/Portfolio";
-import ProjectDetails from "./pages/projects/ProjectDetails";
+import ProjectPage from "./pages/ProjectPage";
 import NotFound from "./pages/NotFound";
 
 function App() {
@@ -16,8 +15,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/projects/portfolio" element={<Portfolio />} />
-          <Route path="/projects/:projectId" element={<ProjectDetails />} />
+          <Route path="/projects/:slug" element={<ProjectPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

@@ -25,7 +25,7 @@ export const skillCategories: SkillCategory[] = [
     title: "backend",
     skills: [
       { name: "Node.js", icon: "/images/skills/nodejs.svg" },
-      { name: "Express.js", icon: "/images/skills/express.svg" },
+      { name: "Express", icon: "/images/skills/express.svg" },
       { name: "MongoDB", icon: "/images/skills/mongodb.svg" },
     ],
   },
@@ -54,6 +54,8 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: "data analysis",
-    skills: [{ name: "RStudio", icon: "/images/skills/rstudio.svg" }],
+    skills: [
+      { name: "RStudio", icon: "/images/skills/rstudio.svg" },
+    ],
   },
 ];

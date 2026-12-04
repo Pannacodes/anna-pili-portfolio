@@ -9,6 +9,12 @@
   --color-muted: #747B78;
   --color-line: #E2E5E2;
   --color-surface: #FFFFFF;
+  /* link colour for use on charcoal (bg-ink) boxes */
+  --color-link-soft: #9DB3C2;
+
+  /* shapes — used as `rounded-card` and `shadow-soft` */
+  --radius-card: 0.75rem;
+  --shadow-soft: 0 1px 3px rgb(41 45 44 / 0.06), 0 4px 12px rgb(41 45 44 / 0.04);
 
   /* typography */
   --font-sans: "Be Vietnam Pro", sans-serif;

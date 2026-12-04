@@ -129,7 +129,7 @@ function About() {
             <div className="mt-8">
               <button
                 onClick={() => setIsCvOpen(true)}
-                className="inline-flex items-center gap-3 border border-line bg-surface px-5 py-3 text-sm text-ink transition-colors hover:border-ink"
+                className="inline-flex items-center gap-3 border border-line px-5 py-3 text-sm text-ink transition-colors hover:border-ink"
               >
                 <span>view my CV</span>
                 <span>↗</span>

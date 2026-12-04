@@ -1,4 +1,4 @@
-import { projects } from "../data/projects";
+import { projects } from "../content/projects";
 import ProjectCard from "../components/ProjectCard";
 
 function Home() {
@@ -28,7 +28,7 @@ function Home() {
       </section>
       <section className="mx-auto w-full max-w-6xl px-6">
         {projects.map((project, index) => (
-          <div key={project.id}>
+          <div key={project.slug}>
             <ProjectCard project={project} isReversed={index % 2 !== 0} />
 
             {index !== projects.length - 1 && (
