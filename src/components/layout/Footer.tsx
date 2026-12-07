@@ -14,7 +14,7 @@ function Footer() {
           <div className="flex items-center gap-5">
             {/* LinkedIn */}
             <a
-              href="https://www.linkedin.com/in/anna-pili-8881a5246/"
+              href="https://www.linkedin.com/in/annapili-webdeveloper/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn profile"
