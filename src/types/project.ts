@@ -48,8 +48,8 @@ export interface Stat {
 
 export interface ArchitectureLayer {
   name: string;
-  /** Shown with icons where src/data/skills.ts has one. */
-  technologies: string[];
+  /** Shown with icons where src/data/skills.ts has one. Optional, to avoid repeating a stack. */
+  technologies?: string[];
   notes: string[];
 }
 
@@ -74,6 +74,8 @@ export type Block =
     }
   | {
       type: "architecture";
+      /** Small label above the diagram, e.g. "Adding a place". */
+      label?: string;
       layers: ArchitectureLayer[];
       /** Labels for the arrows between layers (one fewer than layers). */
       connections: string[];

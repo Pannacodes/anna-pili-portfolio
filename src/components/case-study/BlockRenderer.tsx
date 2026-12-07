@@ -80,6 +80,7 @@ function BlockRenderer({ block }: BlockRendererProps) {
     case "architecture":
       return (
         <ArchitectureDiagram
+          label={block.label}
           layers={block.layers}
           connections={block.connections}
           caption={block.caption}
