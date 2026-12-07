@@ -13,7 +13,9 @@ function TermGrid({ items, columns }: TermGridProps) {
     <div className={`grid grid-cols-1 gap-x-8 gap-y-8 ${layout}`}>
       {items.map(({ term, description }) => (
         <div key={term} className="border-t border-line pt-4">
-          <h4 className="text-base font-semibold text-ink">{term}</h4>
+          <h4 className="text-base font-semibold text-ink">
+            <RichText text={term} />
+          </h4>
           <p className="mt-2 text-sm leading-relaxed text-muted">
             <RichText text={description} />
           </p>

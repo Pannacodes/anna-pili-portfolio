@@ -17,8 +17,13 @@ function ProjectPage() {
   }
 
   const lastIndex = project.sections.length - 1;
-  const hasArchitecture = project.sections.some((section) =>
-    section.blocks.some((block) => block.type === "architecture"),
+  // Is the stack already shown inside an architecture diagram?
+  const stackInDiagram = project.sections.some((section) =>
+    section.blocks.some(
+      (block) =>
+        block.type === "architecture" &&
+        block.layers.some((layer) => (layer.technologies?.length ?? 0) > 0),
+    ),
   );
 
   const endLinks = (
@@ -60,8 +65,8 @@ function ProjectPage() {
           {project.overview}
         </p>
 
-        {/* The stack lives in the architecture diagram; show it here only if there isn't one */}
-        {!hasArchitecture && (
+        {/* Show the stack here unless a diagram already lists it */}
+        {!stackInDiagram && (
           <div className="mx-auto mt-8 max-w-2xl border-t border-line pt-6">
             <TechStack technologies={project.technologies} centered />
           </div>

@@ -68,7 +68,9 @@ function ArchitectureDiagram({
       </div>
 
       {caption && (
-        <figcaption className="mt-4 text-xs text-muted">{caption}</figcaption>
+        <figcaption className="mt-4 text-xs text-muted">
+          <RichText text={caption} />
+        </figcaption>
       )}
     </figure>
   );
