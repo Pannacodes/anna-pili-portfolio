@@ -1,4 +1,5 @@
 import { Routes, Route } from "react-router";
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
 import ScrollToTop from "./components/layout/ScrollToTop";
@@ -23,6 +24,7 @@ function App() {
       </main>
 
       <Footer />
+      <Analytics />
     </div>
   );
 }
