@@ -56,7 +56,7 @@ function FlowArrow({ at = "md" }: FlowArrowProps) {
     <span
       ref={ref}
       aria-hidden="true"
-      className={`flex h-10 w-10 shrink-0 items-center justify-center self-center rounded-full border border-line bg-page text-link transition-all duration-700 motion-reduce:transition-none ${
+      className={`flex h-10 w-10 shrink-0 items-center justify-center self-center text-xl text-link transition-all duration-700 motion-reduce:transition-none ${
         isVisible ? shown : hidden
       }`}
     >
