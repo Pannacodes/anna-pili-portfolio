@@ -1,7 +1,7 @@
 import type { Project } from "../types/project";
 import { Link } from "react-router";
 import Button from "./ui/Button";
-import Tag from "./ui/Tag";
+import TechStack from "./ui/TechStack";
 
 interface ProjectCardProps {
   project: Project;
@@ -34,11 +34,8 @@ function ProjectCard({ project, isReversed }: ProjectCardProps) {
 
         <p className="text-sm leading-relaxed text-muted">{project.summary}</p>
 
-        <div className="flex flex-wrap gap-2">
-          {project.technologies.map((technology) => (
-            <Tag key={technology}>{technology}</Tag>
-          ))}
-        </div>
+        {/* Same style as on the project page: small icons, names, tiny dots */}
+        <TechStack technologies={project.technologies} size="sm" />
 
         <div className="pt-2">
           <Button to={path}>view project →</Button>

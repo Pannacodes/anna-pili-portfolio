@@ -105,9 +105,8 @@ export interface Project {
   /** Introduction paragraph at the top of the project page. */
   overview: string;
   /**
-   * Every technology used, shown as tags on the home page card. On the project
-   * page they appear in the architecture diagram; a project without one shows
-   * this list under the introduction instead.
+   * Every technology used: tags on the home page card, and small icons under
+   * the introduction on the project page (icons come from src/data/skills.ts).
    */
   technologies: string[];
   liveUrl?: string;

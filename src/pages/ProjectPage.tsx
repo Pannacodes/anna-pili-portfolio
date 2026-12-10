@@ -2,7 +2,7 @@ import { Navigate, useParams } from "react-router";
 import BlockRenderer from "../components/case-study/BlockRenderer";
 import CaseStudyImage from "../components/case-study/CaseStudyImage";
 import CaseStudySection from "../components/case-study/CaseStudySection";
-import TechStack from "../components/case-study/TechStack";
+import TechStack from "../components/ui/TechStack";
 import ScrollProgress from "../components/layout/ScrollProgress";
 import Button from "../components/ui/Button";
 import { getProject } from "../content/projects";
@@ -17,14 +17,6 @@ function ProjectPage() {
   }
 
   const lastIndex = project.sections.length - 1;
-  // Is the stack already shown inside an architecture diagram?
-  const stackInDiagram = project.sections.some((section) =>
-    section.blocks.some(
-      (block) =>
-        block.type === "architecture" &&
-        block.layers.some((layer) => (layer.technologies?.length ?? 0) > 0),
-    ),
-  );
 
   const endLinks = (
     <div className="flex flex-wrap gap-3 pt-4">
@@ -65,12 +57,10 @@ function ProjectPage() {
           {project.overview}
         </p>
 
-        {/* Show the stack here unless a diagram already lists it */}
-        {!stackInDiagram && (
-          <div className="mx-auto mt-8 max-w-2xl border-t border-line pt-6">
-            <TechStack technologies={project.technologies} centered />
-          </div>
-        )}
+        {/* Tech stack: small icons, right under the introduction */}
+        <div className="mx-auto mt-8 max-w-2xl border-t border-line pt-6">
+          <TechStack technologies={project.technologies} centered size="sm" />
+        </div>
       </header>
 
       {/* Hero image: its bottom edge sits straight on the top line of section 01, like a clean cut */}

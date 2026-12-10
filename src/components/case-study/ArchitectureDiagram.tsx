@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import type { ArchitectureLayer } from "../../types/project";
 import FlowArrow from "../ui/FlowArrow";
 import RichText from "../ui/RichText";
-import TechStack from "./TechStack";
+import TechStack from "../ui/TechStack";
 
 interface ArchitectureDiagramProps {
   /** Small label above the diagram. */
